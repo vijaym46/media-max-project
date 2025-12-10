@@ -1,0 +1,32 @@
+@import "tailwindcss";  
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Arimo:ital,wght@0,400..700;1,400..700&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Cormorant+Upright:wght@300;400;500;600;700&family=Lugrasimo&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@theme {
+  --font-brand: "Azeret Mono", monospace;
+  --font-liPara: "Lugrasimo", cursive;
+  --font-arimo:  "Arimo", sans-serif;
+  --font-amiri:  "Amiri", serif;
+  --font-cormorant:  "Cormorant Garamond", serif;
+  --font-cormorantUp:  "Cormorant Upright", serif;
+  --font-playfair: "Playfair Display", serif;
+
+  /* Color not working */
+  --color-details: "#F0E8E1";
+  --color-details-text: "#3E2F27";
+};
+
+@layer utilities {
+  .font-brand {
+    font-family: var(--font-brand);
+    font-optical-sizing: auto;
+    font-feature-settings: "liga" 0; /* Optional: Turn off ligatures for coding clarity */
+  }
+
+  .font-playfair {
+    font-family: var(--font-playfair);
+    font-optical-sizing: auto;
+    font-feature-settings: "lnum", "pnum"; /* Optional: nice numbers */
+  }
+
+  
+}
